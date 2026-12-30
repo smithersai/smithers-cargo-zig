@@ -1,0 +1,13 @@
+.{
+    .name = .smithers_cargo,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0x124fe4eb00b1b6de,
+    .paths = .{ "build.zig", "build.zig.zon", "src", "examples", "LICENSE", "README.md", "CHANGELOG.md" },
+    .dependencies = .{
+        .smol_toml = .{
+            .url = "https://github.com/smithersai/smol-toml-zig/archive/2233066d0d65b1ade3dc076531462b9bcbedbbbb.tar.gz",
+            .hash = "smol_toml-0.1.0-2fE1rGHUAAB1UpQUrYSyh96wn3OfpbiMfHKSHvP_4pit",
+        },
+    },
+}

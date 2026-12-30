@@ -1,0 +1,6 @@
+[package]
+name = "lamp"
+version = "0.1.0"
+
+[package.metadata.ci]
+enabled = true
